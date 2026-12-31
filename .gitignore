@@ -1,0 +1,8 @@
+# LibreLane/OpenROAD generated runs and layout artifacts
+librelane/runs/
+
+# Generated simulation binaries, waveforms, and logs
+sim/*.full
+sim/*.quick
+sim/*.vcd
+sim/rtl_*.log
